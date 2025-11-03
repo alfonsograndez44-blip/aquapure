@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AquaPure Perú S.R.L. — Agua pura, vida segura</title>
+  <meta name="description" content="AquaPure Perú S.R.L. fabrica sistemas portátiles de purificación de agua para hogares y comunidades. Tecnología limpia, accesible y sostenible.">
+  <meta name="author" content="AquaPure Perú S.R.L.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0a2540; --accent:#2dd4bf; --light:#f4f7fb; --text:#102a43; --muted:#627d98;
+      --white:#ffffff; --card:#ffffff; --shadow:0 10px 30px rgba(2,8,20,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--text);background:var(--light)}
+    a{color:var(--bg);text-decoration:none}
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+    header{background:linear-gradient(120deg,var(--bg) 0%, #113a68 100%);color:var(--white)}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:10px;align-items:center;font-weight:700;letter-spacing:.2px}
+    .logo-badge{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--accent);color:#083344;font-weight:800}
+    .nav-links a{color:#e6eef7;margin-left:18px;font-weight:500}
+    .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;padding:44px 0 64px}
+    .hero h1{font-size:2.4rem;line-height:1.15;margin:.2rem 0 1rem}
+    .hero p{color:#e2ecf7;opacity:.95;font-size:1.05rem;margin:0 0 1.2rem}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:14px;font-weight:700;box-shadow:var(--shadow);transition:.2s transform}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--accent);color:#083344}
+    .btn-ghost{border:1.5px solid #d0e3ff;color:#e6eef7}
+    .hero-card{background:#0e355d;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+    .hero-card img{width:100%;border-radius:14px;display:block}
+    section{padding:64px 0}
+    .section-title{font-size:1.9rem;margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid #e6ecf5;border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+    .card h3{margin:6px 0 8px}
+    .pill{display:inline-block;background:#e8faf7;color:#0f766e;border:1px solid #99f6e4;font-size:.8rem;padding:4px 10px;border-radius:999px;font-weight:700}
+    .products .card p{min-height:60px}
+    .features{background:#fff}
+    .feature{display:flex;gap:14px;align-items:flex-start}
+    .feature .icon{width:38px;height:38px;border-radius:12px;background:#e6f0ff;display:grid;place-items:center;font-weight:900;color:#0a3a71}
+    .cta-band{background:linear-gradient(120deg, #0a2540, #13436f);color:#e6eef7;border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    footer{padding:36px 0;background:#061a2f;color:#a3b6c9}
+    footer a{color:#cfe2ff}
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .cta-band{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <span class="logo-badge">AQ</span>
+        <span>AquaPure Perú S.R.L.</span>
+      </div>
+      <div class="nav-links">
+        <a href="#about">Nosotros</a>
+        <a href="#products">Productos</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <span class="pill">Agua pura, vida segura</span>
+        <h1>Tecnología portátil de purificación de agua para hogares y comunidades</h1>
+        <p>Fabricamos sistemas accesibles y sostenibles que entregan agua segura donde más se necesita. Energía solar, materiales reciclables y mantenimiento simple.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Contáctanos</a>
+          <a class="btn btn-ghost" href="#products">Ver productos</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img alt="Sistema portátil de purificación de agua AquaPure" src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?q=80&w=1200&auto=format&fit=crop">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">¿Quiénes somos?</h2>
+    <p class="muted">AquaPure Perú S.R.L. es una empresa peruana dedicada al diseño y fabricación de sistemas portátiles de purificación de agua. Combinamos filtración avanzada y energía solar para entregar agua segura en zonas rurales y urbanas.</p>
+    <div class="grid-3" style="margin-top:18px">
+      <div class="card feature">
+        <div class="icon">♻️</div>
+        <div><h3>Sostenible</h3><p>Materiales reciclables y consumo energético mínimo.</p></div>
+      </div>
+      <div class="card feature">
+        <div class="icon">🔬</div>
+        <div><h3>Eficiente</h3><p>Elimina 99.9% de microorganismos y partículas.</p></div>
+      </div>
+      <div class="card feature">
+        <div class="icon">🧰</div>
+        <div><h3>Mantenimiento simple</h3><p>Reemplazo modular de cartuchos y soporte técnico.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="products">
+  <div class="container">
+    <h2 class="section-title">Productos</h2>
+    <div class="grid-3">
+      <div class="card">
+        <span class="pill">Hogar</span>
+        <h3>AquaPure Mini</h3>
+        <p>Sistema portátil para hogares. Capacidad: 10 L. Ideal para uso diario y emergencias.</p>
+        <p><strong>S/ 200</strong></p>
+      </div>
+      <div class="card">
+        <span class="pill">Comunidad</span>
+        <h3>AquaPure Pro</h3>
+        <p>Solución para colegios y comunidades. Capacidad: 50 L/h con panel solar integrado.</p>
+        <p><strong>S/ 1,950</strong></p>
+      </div>
+      <div class="card">
+        <span class="pill">Servicios</span>
+        <h3>Capacitación & Mantenimiento</h3>
+        <p>Talleres de uso seguro del agua y planes de mantenimiento preventivo.</p>
+        <p><strong>Desde S/ 120</strong></p>
+      </div>
+    </div>
+
+    <div class="cta-band" style="margin-top:24px">
+      <div>
+        <h3>¿Listo para llevar agua segura a tu comunidad?</h3>
+        <p class="muted" style="color:#cfe2ff">Escríbenos para cotizar un piloto o solicitar una demostración.</p>
+      </div>
+      <a class="btn btn-primary" href="#contact">Solicitar información</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contacto</h2>
+    <p class="muted">Resolvemos dudas y coordinamos demostraciones. Te responderemos en 24 horas hábiles.</p>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Correo</h3>
+        <p><a href="mailto:contacto@aquapureperu.com">contacto@aquapureperu.com</a></p>
+      </div>
+      <div class="card">
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/51999888777" target="_blank" rel="noopener">+51 999 888 777</a></p>
+      </div>
+      <div class="card">
+        <h3>Redes</h3>
+        <p><a href="#" aria-label="Facebook">Facebook</a> · <a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="LinkedIn">LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <p>© <span id="year"></span> AquaPure Perú S.R.L. — Todos los derechos reservados.</p>
+      <p><a href="#about">Nosotros</a> · <a href="#products">Productos</a> · <a href="#contact">Contacto</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
